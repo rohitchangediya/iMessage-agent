@@ -1,0 +1,19 @@
+{
+  "name": "imessage-ai-bot",
+  "version": "0.1.0",
+  "description": "Learn to build an iMessage AI bot with Spectrum (Photon) and OpenRouter",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "start": "node --env-file=.env --import tsx src/index.ts",
+    "dev": "node --env-file=.env --import tsx --watch src/index.ts"
+  },
+  "dependencies": {
+    "spectrum-ts": "^5.2.0"
+  },
+  "devDependencies": {
+    "typescript": "^5",
+    "@types/node": "^22",
+    "tsx": "^4"
+  }
+}
